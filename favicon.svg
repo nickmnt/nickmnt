@@ -1,16 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="NM">
-  <defs>
-    <linearGradient id="s" x1="15" y1="43" x2="49" y2="21" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#91b6f5"/>
-      <stop offset="1" stop-color="#b9d2fc"/>
-    </linearGradient>
-    <radialGradient id="a" cx="0.5" cy="1.15" r="1.05">
-      <stop offset="0" stop-color="#91b6f5" stop-opacity="0.3"/>
-      <stop offset="0.65" stop-color="#91b6f5" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect width="64" height="64" rx="14" fill="#101722"/>
-  <rect width="64" height="64" rx="14" fill="url(#a)"/>
-  <rect x="0.5" y="0.5" width="63" height="63" rx="13.5" fill="none" stroke="#91b6f5" stroke-opacity="0.35"/>
-  <path d="M15 43V21L30 43V21L39.5 36 49 21V43" fill="none" stroke="url(#s)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg viewBox="0 0 54 36" xmlns="http://www.w3.org/2000/svg">
+  <path d="M0 34 6 2h6l9 20 4-20h6l6 15L48 2h6l-6 32h-7l4-20-10 13-6-13-4 20h-6L10 15 7 34Z" fill="#ffac73"/>
 </svg>

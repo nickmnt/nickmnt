@@ -3,18 +3,20 @@
   const translations = {
     '.skip-link': 'Aller au contenu',
     '.site-nav a': ['Expérience', 'Compétences', 'À propos', 'Contact'],
-    '.header-cta': 'Courriel',
-    '.hero-kicker': 'Développeur logiciel II chez Genetec · Canada',
-    '#hero-title': 'Développeur .NET full-stack créant des <em>logiciels d’entreprise</em> <em>en production.</em>',
-    '.hero-copy': 'Chez Genetec, je développe des logiciels de contrôle d’accès : services C# / .NET, interfaces React / TypeScript, Azure, CI/CD et tests automatisés, avec des résultats mesurables en sécurité et en fiabilité.',
-    '.hero-actions a:first-child, .contact-actions a[href^="mailto:"]': 'Écrire à Nick',
+    '.hero-kicker': 'Développeur .NET full-stack',
+    '.role': 'Développeur logiciel II chez <strong>Genetec</strong> · Canada',
+    '.hero-copy': 'Je développe des logiciels de contrôle d’accès pour des entreprises du Fortune 500. Je travaille sur les services .NET, les interfaces React et les pipelines de mise en production.',
+    '.hero-actions a[href^="mailto:"] span, .contact-actions a[href^="mailto:"] span': 'Écrire à Nick',
     '.contact-actions a[href*="linkedin.com"]': 'Me contacter sur LinkedIn',
-    '.proof-strip li > span': ['de tests de livraison en moins', 'place au hackathon de l’entreprise', 'd’empreinte mémoire en moins', 'de builds Azure CI/CD plus rapides'],
-    '.proof-strip li:nth-child(2) .unit': 're',
-    '.scroll-cue-label': 'Défiler',
-    '.section-index .label': ['Expérience', 'Compétences', 'À propos', 'Contact'],
-    '#experience-title': 'Logiciels en production, CI/CD, automatisation des tests et mentorat.',
-    '#experience .section-heading > p:last-child': 'Chez Genetec, je travaille sur les services .NET, les interfaces React / TypeScript, les pipelines Azure, les revues de sécurité et les tests automatisés de logiciels de contrôle d’accès en production.',
+    '.impact-title': 'Résultats clés',
+    '.proof-strip details p': [
+      'Chez Genetec, j’ai dirigé une révision des tests de régression avec l’aide de l’IA. Nous avons réduit de 60 % le nombre de tests exécutés à chaque livraison.',
+      'J’ai corrigé des problèmes dans nos pipelines Azure CI/CD et amélioré leur fiabilité. Les builds prennent moitié moins de temps, ce qui accélère le retour aux développeurs.',
+      'Une application embarquée manquait de mémoire en production. J’ai résolu le problème en réduisant son empreinte mémoire de 40 %.'
+    ],
+    '.proof-strip .metric': ['de tests en moins par livraison', 'de temps en moins par build Azure', 'de mémoire utilisée en moins'],
+    '.section-index .label': ['Parcours', 'Compétences', 'À propos', 'Contact'],
+    '#experience-title': 'Expérience',
     '.experience-meta h3': ['Développeur logiciel II', 'Développeur logiciel'],
     '.experience-meta .period': ['janv. 2026 - aujourd’hui', 'juin 2024 - janv. 2026'],
     '.experience-row:first-child .lede-list li > span:last-child': [
@@ -32,8 +34,7 @@
       'Découverte de <strong>5</strong> vulnérabilités grâce aux revues de code et aux évaluations de sécurité.',
       'Diagnostic et résolution de <strong>plus de 10</strong> bogues de production signalés par les clients, en collaboration avec les équipes en contact avec eux.'
     ],
-    '#skills-title': 'Les technologies que j’utilise.',
-    '#skills .section-heading > p:last-child': 'Développement backend et frontend, infonuagique, données, qualité et pratiques d’équipe pour créer des logiciels sécurisés de bout en bout.',
+    '#skills-title': 'Outils et technologies',
     '.skills-group summary': ['Backend', 'Frontend', 'Bases de données et mise en cache', 'Infonuagique et DevOps', 'Outils', 'Tests et pratiques', 'Compétences interpersonnelles', 'Langues'],
     '.skills-group:nth-child(3) .chip': ['SQL', 'T-SQL', 'MySQL', 'NoSQL', 'Redis'],
     '.skills-group:nth-child(4) .chip:last-child': 'Pipelines CI/CD',
@@ -41,13 +42,12 @@
     '.skills-group:nth-child(6) .chip': ['Tests (unitaires, intégration, bout en bout)', 'Revues de code', 'Optimisation des performances'],
     '.skills-group:nth-child(7) .chip': ['Résolution de problèmes', 'Collaboration interfonctionnelle', 'Mentorat', 'Communication', 'Priorisation'],
     '.skills-group:nth-child(8) .chip': ['Anglais', 'Français'],
-    '#about-title': 'Développeur .NET capable de livrer des fonctionnalités de bout en bout.',
-    '.about-intro > p:last-child': 'Je crée des services C#/.NET, améliore le CI/CD Azure et rends les tests automatisés plus rapides et plus fiables. Je travaille aussi avec React et TypeScript pour les interfaces, au sein d’équipes anglophones et francophones.',
+    '#about-title': 'Ma façon de travailler',
+    '.about-intro > p:last-child': 'Je travaille en français et en anglais, du développement produit à la mise en production. J’accompagne les développeurs pendant leur intégration et les revues de code, et je partage mes apprentissages avec les autres équipes de R&D.',
     '.about-panel div > span': ['Formation', 'Résultats scolaires', 'Langues'],
     '.about-panel div > strong': ['Baccalauréat en informatique', 'Moyenne de 3,99 / 4,00', 'Anglais et français'],
     '.about-panel div > p': ['Université Ferdowsi, spécialisation en génie logiciel. Juillet 2023.', 'Premier de ma promotion selon la moyenne.', 'Maîtrise de l’anglais et du français.'],
     '#contact-title': 'Restons en contact.',
-    '.contact-copy > p:not(.copy-status)': 'Développeur .NET full-stack au Canada, je me concentre sur les logiciels d’entreprise, les systèmes backend, React, le CI/CD et l’automatisation des tests.',
     '[data-copy-email]': 'Copier le courriel',
     '.site-footer p:last-child': 'Développeur logiciel II · Canada'
   };
@@ -67,7 +67,7 @@
     language = next;
     document.documentElement.lang = language;
     entries.forEach(({ element, en, fr }) => { element.innerHTML = language === 'fr' ? fr : en; });
-    button.textContent = language === 'en' ? 'FR' : 'EN';
+    button.querySelector('span').textContent = language === 'en' ? 'FR' : 'EN';
     button.lang = language === 'en' ? 'fr' : 'en';
     button.setAttribute('aria-label', language === 'en' ? 'Passer en français' : 'Switch to English');
     document.querySelector('.site-nav').setAttribute('aria-label', language === 'fr' ? 'Navigation principale' : 'Primary navigation');
@@ -79,7 +79,6 @@
     status.textContent = '';
     status.classList.remove('is-shown');
     try { localStorage.setItem('language', language); } catch (_) { /* Storage is optional. */ }
-    if (window.ScrollTrigger) window.ScrollTrigger.refresh();
   }
   button.addEventListener('click', () => setLanguage(language === 'en' ? 'fr' : 'en'));
   if (language === 'fr') setLanguage(language);
