@@ -53,7 +53,7 @@ svg {
 }
 .header-track { height: var(--header); justify-content: space-between; border-bottom: 1px solid var(--line); }
 .brand { gap: 12px; font-size: 19px; font-weight: 500; letter-spacing: -.035em; }
-.brand img { width: 38px; filter: hue-rotate(175deg) brightness(1.08); }
+.brand img { width: 38px; }
 .site-nav { gap: clamp(20px, 3vw, 44px); font-size: 14px; color: var(--copy); }
 .header-actions { gap: 24px; }
 .nav-toggle { display: none; }
